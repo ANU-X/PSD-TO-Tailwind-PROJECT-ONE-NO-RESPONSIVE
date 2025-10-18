@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="../style.css" />
+    <link rel="stylesheet" href="./output.css" />
+    <link rel="stylesheet" href="../css/all.min.css" />
+    <link rel="stylesheet" href="../css/fontawesome.min.css" />
+  </head>
+  <body>
+    <nav
+      class="w-full h-10 bg-gray-700 flex justify-around items-center text-center"
+    >
+      <div class="flex gap-4">
+        <p>Currency : GBP</p>
+        <i class="fa-solid fa-caret-down"></i>
+      </div>
+      <div class="flex text-white gap-4">
+        <a href="#"> Register </a>
+        <a href="#"> Sign In </a>
+      </div>
+      <div
+        class="flex bg-[#00c8c8] gap-4 h-full w-35 justify-center items-center text-center text-white"
+      >
+        <i class="fa-solid fa-cart-plus"></i>
+        <p>empty</p>
+        <i class="fa-solid fa-caret-down"></i>
+      </div>
+    </nav>
+    <header
+      class="h-[700px] bg-cover"
+      style="background-image: url(img/hero.jpg)"
+    >
+      <div class="relative flex justify-around items-center top-5">
+        <div>
+          <h3>AVENUE FASHION</h3>
+        </div>
+        <div>
+          <ul class="flex justify-center items-center gap-4">
+            <li>
+              <a href="#"> MENS </a>
+            </li>
+            <div class="relative group inline-block">
+              <button
+                class="flex hover:cursor-pointer hover:text-pink-500 justify-center items-center"
+              >
+                <h3>WOMENS</h3>
+                <i class="fa-solid fa-caret-down"></i>
+              </button>
+              <div
+                class="absolute hidden group-hover:block bg-white shadow-lg w-40"
+              >
+                <a
+                  href="#"
+                  class="block px-4 py-4 text-gray-700 hover:bg-gray-500 hover:text-white"
+                >
+                  Home
+                </a>
+                <a
+                  href="#"
+                  class="block text-gray-700 hover:bg-gray-500 hover:text-white"
+                >
+                  Womens kids
+                </a>
+                <a
+                  href="#"
+                  class="block text-gray-700 hover:bg-gray-500 hover:text-white"
+                >
+                  Top Ginse
+                </a>
+                <a
+                  href="#"
+                  class="block text-gray-700 hover:bg-gray-500 hover:text-white"
+                >
+                  Sloer
+                </a>
+                <div class="bg-gray-900 text-gray-400 text-center">
+                  <h2>
+                    AUTUMN SALE! <br />
+                    UP TO 50% OFF
+                  </h2>
+                </div>
+              </div>
+            </div>
+            <li>
+              <a href="#"> THE BRAND </a>
+            </li>
+            <li>
+              <a href="#"> LOCAL STORES </a>
+            </li>
+            <li>
+              <a href="#"> LOOK BOOK </a>
+            </li>
+          </ul>
+        </div>
+        <div class="border-2 border-solid rounded-2xl">
+          <input type="text" placeholder=" Search " />
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+      </div>
+      <h1
+        class="absolute text-9xl font-extrabold text-gray-900 [letter-spacing:3em] text-center top-80 left-5"
+      >
+        AVE
+      </h1>
+      <button
+        class="absolute bottom-20 right-20 border-2 border-gray-800 hover:bg-gray-800 hover:cursor-pointer"
+      >
+        SHOPE MEN'S COLLECTION
+      </button>
+    </header>
+
+    <hr />
+
+    <section>
+      <div id="cloght">
+        <ul class="flex gap-4 me-5">
+          <li class="hover:text-pink-500">
+            <a href="#"> POPULAR </a>
+          </li>
+          <li class="hover:text-pink-500">
+            <a href="#"> NEW ARRIVALS </a>
+          </li>
+          <li class="hover:text-pink-500">
+            <a href="#"> BEST SELLERS </a>
+          </li>
+          <li class="hover:text-pink-500">
+            <a href="#"> SPECLAL OFFERS </a>
+          </li>
+          <li class="hover:text-pink-500">
+            <a href="#"> COMMING SOON </a>
+          </li>
+        </ul>
+      </div>
+      <div class="grid grid-cols-2 gap-4">
+        <div class="grid grid-cols-2 bg-amber-500">
+          <div class="bg-red-400">
+            <h3 class="absolute text-gray-500">$25.00</h3>
+            <img src="./img/grid-1-1.jpg" alt="imgs" />
+          </div>
+          <div class="bg-green-400">
+            <h3 class="absolute text-gray-500">$25.00</h3>
+            <img src="./img/grid-1-2.jpg" alt="imgs" />
+          </div>
+          <div class="col-span-2 bg-purple-300">
+            <h3 class="absolute text-gray-500">$45.00</h3>
+            <img src="./img/grid-1-3.jpg" alt="imgs" />
+          </div>
+        </div>
+        <div class="grid grid-cols-2 bg-amber-500">
+          <div class="col-span-2 bg-green-500">
+            <h3 class="absolute text-gray-500">$35.00</h3>
+            <img src="./img/grid-2-1.jpg" alt="imgs" />
+          </div>
+          <div class="relative bg-purple-600">
+            <h3 class="absolute text-gray-500">$15.00</h3>
+            <img
+              class="absolute top-0 right-0"
+              src="./img/grid-2-b.jpg"
+              alt="imgs"
+            />
+            <img src="./img/1-Home copy.jpg" alt="imgs" />
+          </div>
+          <div class="bg-red-500">
+            <h3 class="absolute text-gray-500">$56.00</h3>
+            <img src="./img/grid-2-3.jpg" alt="imgs" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="profile">
+      <div class="flex gap-4 justify-around items-center">
+        <div class="relative">
+          <div class="absolute items-center text-right right-4 top-20">
+            <h1 class="font-extrabold text-2xl">
+              MEN'S <br />
+              <span class="font-light tracking-widest"> LOOKBOOK </span>
+            </h1>
+            <p class="pro-pragra">
+              See an item you like and click the button <br />
+              to add it to your lookbook where you can <br />
+              create your own perfect look. <br />
+              It's like your own boutique!
+            </p>
+            <button class="view-button">VIEW NOW</button>
+          </div>
+          <img src="./img/profile-1.jpg" alt="img" />
+        </div>
+
+        <div class="relative">
+          <div class="absolute items-center text-right right-4 top-20">
+            <h1 class="font-extrabold text-2xl">
+              WOMEN'S <br />
+              <span class="font-light tracking-widest"> LOOKBOOK </span>
+            </h1>
+            <p class="pro-pragra">
+              Pellentesque habitant morbi tristique senec-<br />
+              tus et netus et malesuada fames. <br />
+              Pellentesque laoreet quis enim et mattis. <br />
+              Quisque interdum felis tellus.!
+            </p>
+            <button class="view-button">VIEW NOW</button>
+          </div>
+          <img src="./img/profile-2.jpg" alt="img" />
+        </div>
+
+        <div class="relative">
+          <div class="absolute items-center text-right right-4 top-20">
+            <h1 class="font-extrabold text-2xl">
+              YOUR <br />
+              <span class="font-light tracking-widest"> LOOKBOOK </span>
+            </h1>
+            <p class="pro-pragra">
+              See an item you like and click the button <br />
+              to add it to your lookbook where you can <br />
+              create your own perfect look. <br />
+              It's like your own boutique!
+            </p>
+            <button class="view-button">VIEW NOW</button>
+          </div>
+          <img src="./img/profile-3.jpg" alt="img" />
+        </div>
+      </div>
+    </section>
+
+    <footer id="" class="bg-gray-200">
+      <div class="footer-text flex justify-center items-center gap-20 ">
+        <div>
+          <h3 class="f-text font-bold text-gray-700">INPORMATION</h3>
+          <ul class="list_item">
+            <li>
+              <a href="#"> The brand </a>
+            </li>
+            <li>
+              <a href="#"> Local stores </a>
+            </li>
+            <li>
+              <a href="#"> Customer Service </a>
+            </li>
+            <li>
+              <a href="#"> Privacy & coockies </a>
+            </li>
+            <li>
+              <a href="#"> Site map </a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="f-text font-bold text-gray-700">WHY BUY FROM US</h3>
+          <ul class="list_item">
+            <li>
+              <a href="#"> Shipping & returns </a>
+            </li>
+            <li>
+              <a href="#"> Secure shopping </a>
+            </li>
+            <li>
+              <a href="#"> Testimonials </a>
+            </li>
+            <li>
+              <a href="#"> Award winning </a>
+            </li>
+            <li>
+              <a href="#"> Ethical trading </a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="f-text font-bold text-gray-700">LOOKBOOK</h3>
+          <ul class="list_item">
+            <li>
+              <a href="#"> Latest posts </a>
+            </li>
+            <li>
+              <a href="#"> Men's lookbook </a>
+            </li>
+            <li>
+              <a href="#"> Lookbooks RSS feed </a>
+            </li>
+            <li>
+              <a href="#"> View your lookbook </a>
+            </li>
+            <li>
+              <a href="#"> Delete your lookbook </a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="f-text font-bold text-gray-700">YOUR ACCOUNT</h3>
+          <ul class="list_item">
+            <li>
+              <a href="#"> Sign in </a>
+            </li>
+            <li>
+              <a href="#"> Register </a>
+            </li>
+            <li>
+              <a href="#"> View cart </a>
+            </li>
+            <li>
+              <a href="#"> View your lookbook </a>
+            </li>
+            <li>
+              <a href="#"> Track an order </a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="f-text font-bold text-gray-700">CONTACT DETAILS</h3>
+          <p class="head_office text-gray-500">
+            Head Office: Avenue Fashion. <br />
+            180-108 Regent Street, London.
+          </p>
+          <p class="text-gray-500">Telephone: 01235-458-956</p>
+          <p class="text-gray-500">Email: support@mywebsite.com</p>
+        </div>
+      </div>
+      <div class="socal flex justify-center items-center gap-3 text-center">
+        <div class=" flex flex-col justify-center items-center socal-1 bg-gray-900 text-2xl text-white">
+          <h1> AWARD WINNER </h1>
+          <h1> FASHION AWARDS 2025 </h1>
+        </div>
+        <div class="socal-2 bg-[#00c8c8] flex items-center justify-center gap-4 text-2xl">
+          <i class="fa-brands fa-square-facebook"></i>
+          <i class="fa-brands fa-square-x-twitter"></i>
+          <i class="fa-brands fa-square-instagram"></i>
+          <i class="fa-brands fa-square-linkedin"></i>
+        </div>
+      </div>
+      <div class="flex justify-around bg-gray-800 text-gray-500">
+        <div>
+          <p> &copy; 2025 Avenue Fashion<sup>TM</sup> </p>
+        </div>
+        <div class="flex gap-3">
+          <p> Design by anudesign.com </p>
+          <p> Dev by popularweb.com </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
